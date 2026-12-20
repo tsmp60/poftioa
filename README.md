@@ -60,3 +60,5 @@ See the source files for the controls supported by each animation.
 ## Credits and redistribution
 
 The four Python scripts and matching preview images were supplied with the project. Attribution notes are in `ATTRIBUTION.md` and `THIRD_PARTY_NOTICES.md`. Check the original creators' terms before redistributing their work publicly.
+
+This project Used AI for help
