@@ -1,5 +1,9 @@
 # poftioa
-
+<p align="center">
+  <img src="screenshot.png"
+       alt="Poftioa website preview"
+       width="800">
+</p>
 A small, hand-drawn-feeling gallery of Python animations. The website plays the supplied MP4 recordings directly in the selected card. The original Python source files remain in `animations/`.
 
 ## Run locally
